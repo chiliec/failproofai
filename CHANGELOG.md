@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1-beta.0 — 2026-08-14
+
+### Docs
+
+- Add an implementation-ready plan for a fresh FailproofAI documentation site centered on tracing agent runs, auditing failures, evaluating live quality, and deploying policies that prevent recurring failures.
+
 ## 1.0.1-beta.0 — 2026-08-12
 
 ### Features
